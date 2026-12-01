@@ -71,7 +71,7 @@
     "@cypress/schematic": "^3.0.0",
     "@types/jasmine": "^7.0.0",
     "@types/node": "^24.19.2",
-    "@typescript-eslint/eslint-plugin": "^8.72.1",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
     "@typescript-eslint/parser": "^8.72.1",
     "commit-and-tag-version": "^13.3.0",
     "cpy-cli": "^7.0.0",
