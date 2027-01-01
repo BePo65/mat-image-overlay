@@ -73,7 +73,7 @@
     "@types/node": "^24.19.2",
     "@typescript-eslint/eslint-plugin": "^8.74.0",
     "@typescript-eslint/parser": "^8.74.0",
-    "commit-and-tag-version": "^13.5.0",
+    "commit-and-tag-version": "^13.6.2",
     "cpy-cli": "^7.0.0",
     "cypress": "^14.5.4",
     "cypress-real-events": "^1.15.1",
